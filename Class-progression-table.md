@@ -1,6 +1,8 @@
 *Version: 0.8.1*
 
-|Level | Ability                     | Water                     | Earth                    | Fire             | Air
+"id." means the class's ability has the same name as the ability type.
+
+|Level | Ability Type                | Water                     | Earth                    | Fire             | Air
 |:-----|:----------------------------|:--------------------------|:-------------------------|:-----------------|:----
 |1     |**Bending, Bending Attack**  | id.                       | id.                      | id.              | id.
 |      |                             |                           |                          |                  | Unarmored Defense
