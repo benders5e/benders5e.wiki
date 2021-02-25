@@ -16,7 +16,6 @@
 
 ### [0.9] - TBA
   - No more adding damage bonus to forms
-  - Earth & Fire: decrease number of projectiles in _Projectile_ form from 4 to 3
   - Boomerang doesn't come back on a hit anymore
   - Add Pro Bending rules
   - Create a bender-specific character sheet!
