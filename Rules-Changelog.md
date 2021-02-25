@@ -25,6 +25,7 @@
   #### Water
   - nerf damage of _Water Blade_ form since it has AC decreasing benefits; wording
   - Increase cost of _Water Wall_ to 3 chi (from 1), add a duration, and change the wording on how to freeze sections of the wall
+  - Replace DC 13 in _Ice Prison_ and _Ice Creeper_ forms with waterbending DC
 
 ### [0.8.1] - 2020.09.10
   - Add descriptions for Physical and Spirit World
