@@ -28,6 +28,7 @@
 
   #### Fire
   - Update Shocking Strike feature for balance
+  - Update _Lashing Flames_ damage
 
 ### [0.8.1] - 2020.09.10
   - Add descriptions for Physical and Spirit World
