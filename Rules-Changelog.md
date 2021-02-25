@@ -10,15 +10,21 @@
 [Version 0.2](#02---20200606-no-release)  
 [Version 0.1](#01---20200531-no-release)
 
-*Note: versions up to and including 0.8.1 were released on the [old repository](https://github.com/nglaeser/benders/releases), and their full text can be found there.*
+*Note: versions of the homebrew up to and including 0.8.1 were released on the [old repository](https://github.com/nglaeser/benders/releases), and their full text can be found there.*
 
 ---
 
 ### [0.8.2] - TBA
   - No more adding damage bonus to forms
   - Earth & Fire: decrease number of projectiles in _Projectile_ form from 4 to 3
-  - Water: nerf damage of _Water Blade_ form since it has AC decreasing benefits; wording
+  - Boomerang doesn't come back on a hit anymore
+  - Add Pro Bending rules
+  - Create a bender-specific character sheet!
   - Update Acknowledgments
+
+  #### Water
+  - nerf damage of _Water Blade_ form since it has AC decreasing benefits; wording
+  - Increase cost of _Water Wall_ to 3 chi (from 1), add a duration, and change the wording on how to freeze sections of the wall
 
 ### [0.8.1] - 2020.09.10
   - Add descriptions for Physical and Spirit World
