@@ -20,6 +20,8 @@
   - Add Pro Bending rules
   - Create a bender-specific character sheet!
   - Update Acknowledgments
+  - Decrease number of chi exhaustion points by 1 to match up with die used to track them
+  - Clarify that normal range is used for bending sources and long range imposes disadvantage for bending *attacks*
 
   #### Water
   - nerf damage of _Water Blade_ form since it has AC decreasing benefits; wording
@@ -29,6 +31,8 @@
   #### Fire
   - Update Shocking Strike feature for balance
   - Update _Lashing Flames_ damage
+  - Change the entire Combustionbending ability progression
+  - Update 7th and 11th level Energy Reading abilities
 
 ### [0.8.1] - 2020.09.10
   - Add descriptions for Physical and Spirit World
