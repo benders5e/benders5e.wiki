@@ -1,4 +1,4 @@
-[Version 0.9](#09---tba)  
+[Version 0.9.0](#090---tba)  
 [Version 0.8.1](#081---20200910)  
 [Version 0.8.0](#080---20200823)  
 [Version 0.7.1](#071---20200806)  
@@ -14,7 +14,7 @@
 
 ---
 
-### [0.9] - TBA
+### [0.9.0] - TBA
   - No more adding damage bonus to forms
   - Boomerang doesn't come back on a hit anymore
   - Add Pro Bending rules
