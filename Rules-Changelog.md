@@ -29,7 +29,7 @@
   - Replace DC 13 in _Ice Prison_ and _Ice Creeper_ forms with waterbending DC
 
   #### Fire
-  - Update Shocking Strike feature for balance
+  - Update Shocking Strike ability for balance
   - Update _Lashing Flames_ damage
   - Change the entire Combustionbending ability progression
   - Update 7th and 11th level Energy Reading abilities
