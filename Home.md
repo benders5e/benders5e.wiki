@@ -1,5 +1,5 @@
 Welcome to the benders5e wiki!
 
 # Pages
-[Changelog](./changelog)  
+[Changelog](./Rules-Changelog)  
 [Class progression table](./class-progression-table)  
