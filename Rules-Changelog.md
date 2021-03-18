@@ -22,17 +22,28 @@
   - Update Acknowledgments
   - Decrease number of chi exhaustion points by 1 to match up with die used to track them
   - Clarify that normal range is used for bending sources and long range imposes disadvantage for bending *attacks*
+  - Clarify when you regain expended chi each turn
+  - Specify when in the turn chi exhaustion kicks in
 
   #### Water
   - Nerf damage of _Water Blade_ form since it has AC decreasing benefits; wording
   - Increase cost of _Water Wall_ to 3 chi (from 1), add a duration, and change the wording on how to freeze sections of the wall
   - Replace DC 13 in _Ice Prison_ and _Ice Creeper_ forms with waterbending DC
+  - Add time limit to _Ice Shield_ (1 minute)
+  - Plantbenders get Naturalist benefits on all plant terrain, not just one favored terrain
+
+  #### Earth
+  - _Earth Smash_ can't be used for attacks against other creatures until 9th level
+  - Specify that unwilling creatures can attempt to avoid _Earth Launch_
 
   #### Fire
   - Update Shocking Strike ability for balance
   - Update _Lashing Flames_ damage
   - Change the entire Combustionbending ability progression
   - Update 7th and 11th level Energy Reading abilities
+
+  #### Air
+  - Make Dodge cost an extra chi in _Nimble Action_
 
 ### [0.8.1] - 2020.09.10
   - Add descriptions for Physical and Spirit World
