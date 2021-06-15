@@ -1,6 +1,6 @@
 *Version: 0.8.1*
 
-"id." means the class's ability has the same name as the ability type.
+Overview of the abilities gained by each bending class for each level. "id." means the class's ability has the same name as the ability type.
 
 |Level | Ability Type                | Water                     | Earth                    | Fire             | Air
 |:-----|:----------------------------|:--------------------------|:-------------------------|:-----------------|:----
